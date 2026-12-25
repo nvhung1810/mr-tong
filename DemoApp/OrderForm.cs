@@ -11,7 +11,7 @@ namespace DemoApp
 
         public string FormatTotal(decimal total)
         {
-            return Microsoft.VisualBasic.Compatibility.VB6.Support.Format(total, "#,##0");
+            return total.ToString("#,##0");
         }
 
         public int Subtotal(string quantityText, int price)
