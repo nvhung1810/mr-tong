@@ -11,7 +11,7 @@ namespace DemoApp
 
         public int NameLength(string customerName)
         {
-            return customerName.Len;
+            return customerName.Length;
         }
     }
 }
