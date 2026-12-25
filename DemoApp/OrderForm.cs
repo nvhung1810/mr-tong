@@ -16,7 +16,7 @@ namespace DemoApp
 
         public int Subtotal(string quantityText, int price)
         {
-            int quantity = quantityText;
+            int quantity = int.Parse(quantityText);
             return quantity * price;
         }
     }
