@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 
 namespace DemoApp
 {
@@ -6,17 +7,17 @@ namespace DemoApp
     {
         public string BuildLine(string code, string name)
         {
-            return code + vbTab + name;
+            return code + "\t" + name;
         }
 
         public string FormatTotal(decimal total)
         {
-            return Microsoft.VisualBasic.Compatibility.VB6.Support.Format(total, "#,##0");
+            return total.ToString("#,##0", CultureInfo.InvariantCulture);
         }
 
         public int Subtotal(string quantityText, int price)
         {
-            int quantity = quantityText;
+            int quantity = int.Parse(quantityText);
             return quantity * price;
         }
     }
