@@ -6,7 +6,7 @@ namespace DemoApp
     {
         public string BuildLine(string code, string name)
         {
-            return code + vbTab + name;
+            return code + "\t" + name;
         }
 
         public string FormatTotal(decimal total)
