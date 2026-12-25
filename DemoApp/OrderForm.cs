@@ -1,4 +1,5 @@
 using System;
+using System.Globalization;
 
 namespace DemoApp
 {
@@ -11,7 +12,7 @@ namespace DemoApp
 
         public string FormatTotal(decimal total)
         {
-            return total.ToString("#,##0");
+            return total.ToString("#,##0", CultureInfo.InvariantCulture);
         }
 
         public int Subtotal(string quantityText, int price)
